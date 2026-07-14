@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465048449854",
+    "project_id": "futsalgo-1eb8b",
+    "storage_bucket": "futsalgo-1eb8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465048449854:android:f30698f03ad91a2fa2326f",
+        "android_client_info": {
+          "package_name": "com.sulav.futsalgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVDsSXakBZoUWOnIUKS98o5IW7pnNVTbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
