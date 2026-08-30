@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../providers/explore_provider.dart';
+import '../../providers/navigation_provider.dart';
 import '../../widgets/common/futsalgo_app_bar.dart';
 import '../../widgets/common/loading_view.dart';
 import '../../widgets/common/empty_view.dart';
@@ -62,16 +63,6 @@ class _ExplorePageState extends State<ExplorePage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _GreetingCard(),
-                  const SizedBox(height: AppSpacing.xxl),
-                  _SectionHeader(title: 'BROWSE COURTS', onViewAll: () {}),
-                  const SizedBox(height: AppSpacing.md),
-                  _CourtsSection(onBookNow: _openBookSlot),
-                  const SizedBox(height: AppSpacing.xxl),
-                  const Text('QUICK BOOKING', style: AppTextStyles.label),
-                  const SizedBox(height: AppSpacing.md),
-                  const _QuickBookingGrid(),
-                  const SizedBox(height: AppSpacing.xxl),
                   Consumer<ExploreProvider>(
                     builder: (context, provider, _) {
                       return TextField(
@@ -85,6 +76,18 @@ class _ExplorePageState extends State<ExplorePage> {
                       );
                     },
                   ),
+                  const SizedBox(height: AppSpacing.md),
+                  _GreetingCard(),
+                  const SizedBox(height: AppSpacing.xxl),
+                  _SectionHeader(title: 'BROWSE COURTS', onViewAll: () {
+                    Provider.of<NavigationProvider>(context, listen: false).setIndex(2);
+                  }),
+                  const SizedBox(height: AppSpacing.md),
+                  _CourtsSection(onBookNow: _openBookSlot),
+                  const SizedBox(height: AppSpacing.xxl),
+                  const Text('QUICK BOOKING', style: AppTextStyles.label),
+                  const SizedBox(height: AppSpacing.md),
+                  const _QuickBookingGrid(),
                   const SizedBox(height: AppSpacing.xxl),
                 ],
               ),

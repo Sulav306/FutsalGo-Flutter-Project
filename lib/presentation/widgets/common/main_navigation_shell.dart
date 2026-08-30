@@ -5,6 +5,7 @@ import '../../pages/explore/explore_page.dart';
 import '../../pages/my_bookings/my_bookings_page.dart';
 import '../../pages/admin/admin_dashboard_page.dart';
 import '../../pages/courts/courts_list_page.dart';
+import '../../pages/notifications_page.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/responsive.dart';
 
@@ -20,6 +21,7 @@ class MainNavigationShell extends StatelessWidget {
     MyBookingsPage(),
     CourtsListPage(),
     AdminDashboardPage(),
+    NotificationsPage(),
   ];
 
   static const _destinations = [
@@ -27,6 +29,7 @@ class MainNavigationShell extends StatelessWidget {
     (icon: Icons.calendar_today_outlined, selectedIcon: Icons.calendar_today, label: 'Bookings'),
     (icon: Icons.grid_view_outlined, selectedIcon: Icons.grid_view, label: 'Courts'),
     (icon: Icons.dashboard_outlined, selectedIcon: Icons.dashboard, label: 'Admin'),
+    (icon: Icons.notifications_outlined, selectedIcon: Icons.notifications, label: 'Notifications'),
   ];
 
   @override
